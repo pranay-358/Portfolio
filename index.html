@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pranay Portfolio</title>
+  <link rel="icon" type="image/png" href="/assets/cropped_image (1).png">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/locomotive-scroll@3.5.4/dist/locomotive-scroll.css">
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Preload critical assets -->
+  <link rel="preload" href="style.css" as="style">
+  <link rel="preload" href="locomotive.js" as="script">
+</head>
+
+<body>
+  <div id="boss">
+    <!-------------------------------- page1 ---------------------------->
+    <div id="page1">
+      <header>
+        <nav>
+          <div class="logo">Portfolio</div>
+        </nav>
+      </header>
+
+      <main class="hero">
+        <img src="/assets/b&w.jpg" alt="Profile Photo" class="profile-img" />
+        <h1>I'm Pranay.</h1>
+        <h2 style="color: rgb(179, 225, 237);">"Learning, designing, hoping 🙃"</h2>
+        <p class="description">
+          I am an Engineering student pursuing a Bachelor's degree in Computer Science and currently in my pre-final
+          year. As an aspiring full-stack web developer, I have experience with HTML, CSS, JavaScript, React, Node.js,
+          and Express.js, and I am currently learning MongoDB to strengthen my backend development skills. I enjoy
+          building interactive and user-friendly web applications.
+        </p>
+        <div class="arrow">&#8595;</div>
+      </main>
+    </div>
+
+    <!-------------------------------- page2 ---------------------------->
+    <div id="page2">
+      <h2 class="section-heading">Projects</h2>
+
+      <div class="projects-container" data-scroll data-scroll-speed="2">
+
+        <!-- Project Card 1 -->
+        <div class="project-card">
+          <img src="assets/text to image.png" alt="Project 1 Image" class="project-img">
+          <div class="project-info">
+            <h3 class="project-title">Text-to-Image Generator</h3>
+            <p class="project-desc">A full-stack MERN app to convert text into downloadable images.</p>
+            <div class="project-buttons">
+              <a href="https://github.com/pranay-358/Ai-text-to-image-generator" target="_blank" class="github-btn">View on
+                GitHub</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project Card 2 -->
+        <div class="project-card">
+          <img src="assets/Tech Creators at Work.png" alt="Project 2 Image" class="project-img">
+          <div class="project-info">
+            <h3 class="project-title">Personal Portfolio</h3>
+            <p class="project-desc">The portfolio you're currently viewing — built using HTML, CSS, JS.</p>
+            <div class="project-buttons">
+              <a href="https://github.com/pranay-358/Portfolio" target="_blank" class="github-btn">View on GitHub</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project Card 3 -->
+        <div class="project-card">
+          <img src="assets/weather.jpg" alt="Project 3 Image" class="project-img">
+          <div class="project-info">
+            <h3 class="project-title">Weather App</h3>
+            <p class="project-desc">A simple weather app using OpenWeatherMap API and JS fetch.</p>
+            <div class="project-buttons">
+              <a href="https://github.com/pranay-358/Portfolio" target="_blank" class="github-btn">View on
+                GitHub</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-------------------------------page3---------------------------->
+    <div id="page3">
+      <h2 class="section-heading">Skills</h2>
+
+      <div class="skills-container">
+
+        <!-- Left: Skills with Icons -->
+        <div class="skills-icons" data-scroll data-scroll-speed="-0.2" data-scroll-direction="horizontal">
+
+          <div class="skill-block">
+            <h3>Frontend</h3>
+            <div class="icons">
+              <img src="assets/html.svg" alt="HTML">
+              <img src="assets/css.svg" alt="CSS">
+              <img src="assets/js.svg" alt="JavaScript">
+              <img src="assets/react.svg" alt="React">
+            </div>
+          </div>
+
+          <div class="skill-block">
+            <h3>Backend</h3>
+            <div class="icons">
+              <img src="assets/node.svg" Node.js">
+              <img src="assets/express.svg" alt="Express.js">
+            </div>
+          </div>
+
+          <div class="skill-block">
+            <h3>Database</h3>
+            <div class="icons">
+              <img src="assets/mongo.svg" alt="MongoDB">
+            </div>
+
+            <h3>Programming language</h3>
+            <div class="icons">
+              <img src="assets/java.svg" alt="MongoDB">
+            </div>
+          </div>
+
+          <div class="skill-block">
+            <h3>Tools & Programming</h3>
+            <div class="icons">
+              <img src="assets/cursor.png" alt="Git">
+              <img src="assets/github-mark.svg" alt="github">
+              <img src="assets/postman-logo-png_seeklogo-487551.png" alt="Postman">
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Right: Description -->
+        <div class="skills-description" data-scroll data-scroll-speed="0.5" data-scroll-direction="horizontal">
+          <p>
+            I have a strong foundation in frontend technologies like HTML, CSS, and JavaScript, and have applied them
+            effectively in several projects. Recently, I've expanded into backend development with Node.js, Express.js,
+            and MongoDB, and have already built full-stack applications that demonstrate how these technologies work
+            together. While I'm still gaining deeper experience, I'm confident in the skills I've learned and continue
+            to grow rapidly by working on real-world projects and challenging myself to improve every day.
+            <br>
+            I'm also well-versed with development tools like Git, GitHub, VS Code, Postman, and Cursor AI—which I actively
+            use to enhance my productivity and coding efficiency. Working with Cursor AI has helped me better understand
+            how to frame precise and detailed prompts, which improves collaboration with AI tools. I'm always eager to
+            explore new technologies, and I approach every tool and concept with curiosity and a willingness to grow.
+          </p>
+        </div>
+
+      </div>
+    </div>
+
+
+    <!---------------------------page4--------------------->
+    <!-- ------------------------------- Internship Section ---------------------------- -->
+    <div id="page4">
+      <!-- Left Side: Internship Info -->
+      <div class="internship-left">
+        <h2 style="color: azure;">Android Developer Virtual Internship</h2>
+        <p>
+          ◦ Completed a 10-week virtual internship in Android development, organized by AICTE and EduSkills in
+          partnership with Google for Developers. Gained hands-on experience in building and deploying mobile
+          apps, while developing strong problem-solving and technical skills.
+        </p>
+      </div>
+
+      <!-- Right Side: Certificate Button -->
+      <div class="internship-right">
+        <a href="assets/Pranay Chandrabhan Tembhurne 172432.pdf" target="_blank">
+          <button>Show Certificate</button>
+        </a>
+      </div>
+    </div>
+
+    <!---------------------------page5--------------------->
+    <!-- ------------------------------- Eduaction Section ------------------------------>
+
+    <div id="page5">
+      <div class="education-cert-container">
+
+        <!-- Left: Education -->
+        <div class="education-box" data-scroll data-scroll-speed="0.5" data-scroll-direction="horizontal">
+          <h2>Education</h2>
+          <ul>
+            <li>My name is Pranay Chandrabhan Tembhurne ,here's my Eduactional details :</li>
+            <li><strong>B.Tech in Computer Science</strong> 2022 - Present<br>Priyadarshini college of Engineering
+              ,nagpur [Overall GPA :7.9 ]</li>
+            <li><strong>Higher Secondary (HSC)</strong> 2021 - 2022<br>Sarswati junior college Arjuni/Mor </br>
+              Percentage : 84.67% </li>
+            <li><strong>Secondary School (SSC)</strong> 2019 - 2020<br>B.A.D. High School Navegaon/bandh </br>
+              Percentage : 91.80%</li>
+          </ul>
+
+          <h2>Recognisation Events</h2>
+          <ul>
+            <li>
+              Second prize in Hackathon [IT - PCE]
+              <a href="assets/hack.jpg" target="_blank" class="cert-btn">Show Certificate</a>
+            </li>
+          </ul>
+
+        </div>
+
+        <!-- Right: Certifications -->
+        <div class="certification-box" data-scroll data-scroll-speed="-0.5" data-scroll-direction="horizontal">
+          <h2>Certifications /Cources </h2>
+          <ul id="list-certificate">
+            <li>Geeks for Geeks 160 days challenge .<a href="assets/certificate gfg.pdf" target="_blank" class="cert-btn">Show Certificate</a></li>
+            <li>TCS iON Carrier Edge-Young Professional <a href="assets/hack.jpg" target="_blank" class="cert-btn">Show Certificate</a></button></li>
+            <li>HackerRank Java Certification <a href="assets/hack.jpg" target="_blank" class="cert-btn">Show Certificate</a></li>
+            <li>Greate learning- python fundamentals <a href="assets/Pranay chandrabhan tembhurne.pdf" target="_blank" class="cert-btn">Show Certificate</a></li>
+          </ul>
+
+        </div>
+
+      </div>
+    </div>
+
+    <!--------------------------------------page6-------------------------->
+    <div id="page6">
+      <section class="feedback-section">
+        <div class="feedback-text">
+          <h2>Contact :</h2>
+          <h3>Email : pranaytembhurne73@gmail.com <br> Mobile no : 8308925374 </h3>
+          <p>Local Address : shirke layout,vaisali nagar,nagpur</p>
+          <p>"Have suggestions or feedback? I'd love to hear how we can make your experience even better."</p>
+        </div>
+        <form class="feedback-form" id="feedback-form">
+          <input type="text" name="name" placeholder="Your Name" required>
+          <input type="email" name="email" placeholder="Your Email" required>
+          <input type="text" name="feedback" placeholder="Write your feedback..." required>
+          <button type="submit">Send Feedback</button>
+        </form>
+      </section>
+
+      <section class="resume-section">
+        <div class="resume-card">
+          <h1>RESUME</h1>
+          <p>Read more about my experience.</p>
+          <a href="assets/Academic_CV_Template__1_ (2).pdf" target="_blank" class="resume-button">Show Resume</a>
+
+        </div>
+      </section>
+
+      <section class="Sociel-handles">
+      <div class="social-media-section">
+        <h2>Follow Me</h2>
+        <ul>
+          <li><a href="https://www.instagram.com/pranay_3583/" target="_blank"><img src="assets/instagram.png" alt="Instagram Icon"></a></li>
+          <li><a href="https://www.linkedin.com/in/pranay-tembhurne-129683251/" target="_blank"><img src="assets/linkedin.png" alt="LinkedIn Icon"></a></li>
+          <li><a href="https://www.twitter.com/yourtwitterprofile" target="_blank"><img src="assets/twitter.png" alt="Twitter Icon"></a></li>
+          <li><a href="https://github.com/pranay-358" target="_blank"><img src="assets/github-mark.svg" alt="GitHub Icon"></a></li>
+        </ul>
+      </div>
+      </section>
+      
+    </div>
+
+  </div>
+
+
+
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.5/gsap.min.js"></script>
+  <!-- Locomotive Scroll JS CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/locomotive-scroll@3.5.4/dist/locomotive-scroll.js"></script>
+  <!-- GSAP ScrollTrigger CDN -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+
+  <!-- Your Locomotive JS file -->
+  <script src="locomotive.js"></script>
+
+  <script src="gsap.js"></script>
+
+  <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+  <script>
+    (function(){
+      emailjs.init('E64vOKHiFHX2OejhU'); // <-- Replace with your EmailJS public key
+    })();
+
+    document.getElementById('feedback-form').addEventListener('submit', function(event) {
+      event.preventDefault();
+      emailjs.sendForm('service_48ehuzb', 'template_rh10z3r', this)
+        .then(function() {
+          alert('Feedback sent successfully!');
+        }, function(error) {
+          alert('Failed to send feedback. Please try again.');
+          console.log(error);
+        });
+    });
+  </script>
+
+</body>
+
+</html>
